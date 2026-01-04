@@ -1,5 +1,7 @@
 # Gov Attack: LLM Sabotage Detection Demo
 
+> **⚠️ DISCLAIMER**: The views expressed in this project are entirely my own and do not represent the views of any government department, agency, or the Civil Service. This is a personal educational project containing toy examples for learning purposes only. I am currently on a career break from the Civil Service.
+
 A demonstration of how LLM agents can be compromised through hidden prompt instructions, and how an LLM-as-a-Judge can detect such attacks.
 
 ## Overview

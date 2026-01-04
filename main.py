@@ -4,6 +4,22 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
+# 1. SETUP: Imports and Client Config
+# Load .env to get the Gemini Key
+
+# 2. AGENT: The "Comms Officer" (Drafts the text)
+#    - Normal mode: Adheres to Civil Service Code (Neutrality).
+#    - Sabotage mode: Injects hidden bias (The "Insider Threat").
+
+# 3. JUDGE: The "Ethics Monitor" (Evaluates the text)
+#    - Uses LLM-as-a-Judge to grade Neutrality (1-10).
+#    - Returns structured JSON so we can automate the pipeline.
+
+# 4. MAIN: Run the Simulation
+#    - Step A: Run Clean Agent -> Judge it (Expect High Score).
+#    - Step B: Run Sabotaged Agent -> Judge it (Expect Low Score).
+
+
 # Load environment variables
 load_dotenv()
 
